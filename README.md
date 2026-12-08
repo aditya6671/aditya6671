@@ -48,7 +48,12 @@
 ### 📈 My Contribution City
 
 <p align="center">
-  <img width="90%" src="https://raw.githubusercontent.com/aditya6671/profile-assets/output/profile-night-rainbow.svg" alt="3D contribution graph" />
+  <img width="90%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
+</p>
+
+<p align="center">
+  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aditya6671&theme=tokyonight&utcOffset=5.5" alt="Commits by hour" />
+  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aditya6671&theme=tokyonight" alt="Commits by language" />
 </p>
 
 ### 🕒 Commit Insights
