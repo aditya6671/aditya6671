@@ -1,5 +1,5 @@
-<h1 align="center"> 𝗛𝗶 🍂, 𝗧𝗵𝗶𝘀 𝗶𝘀 𝗔𝗱𝗶𝘁𝘆𝗮 𝗣𝗿𝗮𝘀𝗮𝗱</h1>
-<h3 align="center">Computer Science Undergraduate | Aspiring Software Developer</h3>
+
+<img width="2048" height="768" alt="Sleek GitHub Tech Profile Banner" src="https://github.com/user-attachments/assets/e0e997c6-aedb-46c5-aa89-b2e8519feea3" />
 
 <p align="center">
   <a href="https://linkedin.com/in/aditya-prasad-1792123a2"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
