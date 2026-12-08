@@ -10,14 +10,15 @@
 
 <img align="right" width="320" alt="Coding animation" src="https://github.com/user-attachments/assets/2f4a52de-6900-4b14-8030-b523bf2d6c6d" />
 
-🚀 𝙰𝚋𝚘𝚞𝚝 𝙼𝚎:->
+ ♠︎ 𝐀𝐛𝐨𝐮𝐭 𝐌𝐞:->
 
 ⤷ 𝘊𝘶𝘳𝘳𝘦𝘯𝘵𝘭𝘺 𝘭𝘦𝘢𝘳𝘯𝘪𝘯𝘨 | 💻 𝘋𝘚𝘈 𝘸𝘪𝘵𝘩 𝘊++ | 𝘢𝘯𝘥 𝘴𝘵𝘳𝘦𝘯𝘨𝘵𝘩𝘦𝘯𝘪𝘯𝘨 𝘮𝘺 𝘱𝘳𝘰𝘣𝘭𝘦𝘮-𝘴𝘰𝘭𝘷𝘪𝘯𝘨 𝘴𝘬𝘪𝘭𝘭𝘴.<br>
 ⤷ Working with **Python, JavaScript and React**.<br>
 ⤷ 𝘌𝘹𝘱𝘭𝘰𝘳𝘪𝘯𝘨 🚀 𝘊++, 𝘗𝘺𝘵𝘩𝘰𝘯, 𝘋𝘢𝘵𝘢 𝘚𝘵𝘳𝘶𝘤𝘵𝘶𝘳𝘦𝘴 & 𝘈𝘭𝘨𝘰𝘳𝘪𝘵𝘩𝘮𝘴, 𝘞𝘦𝘣 𝘋𝘦𝘷𝘦𝘭𝘰𝘱𝘮𝘦𝘯𝘵, 𝘢𝘯𝘥 𝘈𝘐/𝘔𝘓.<br>
 ⤷ Open to collaborating on **open source and hackathon projects**.<br>
 ⤷ 𝘐 𝘦𝘯𝘫𝘰𝘺 𝘣𝘶𝘪𝘭𝘥𝘪𝘯𝘨 𝘱𝘳𝘰𝘫𝘦𝘤𝘵𝘴 🛠️ 𝘭𝘦𝘢𝘳𝘯𝘪𝘯𝘨 𝘯𝘦𝘸 𝘵𝘦𝘤𝘩𝘯𝘰𝘭𝘰𝘨𝘪𝘦𝘴, 𝘢𝘯𝘥 𝘪𝘮𝘱𝘳𝘰𝘷𝘪𝘯𝘨 𝘮𝘺 𝘤𝘰𝘥𝘪𝘯𝘨 𝘴𝘬𝘪𝘭𝘭𝘴 𝘦𝘷𝘦𝘳𝘺 𝘥𝘢𝘺.<br>
-⤷ Reach me at **adityaprasad6671@gmail.com**
+
+⤷ Reach me at   **adityaprasad6671@gmail.com**
 
 
 ### 🛠️ 𝙻𝚊𝚗𝚐𝚞𝚊𝚐𝚎𝚜 𝚊𝚗𝚍 𝚃𝚘𝚘𝚕𝚜 :
