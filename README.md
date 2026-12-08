@@ -1,5 +1,6 @@
 
-<img width="2048" height="768" alt="Sleek GitHub Tech Profile Banner" src="https://github.com/user-attachments/assets/e0e997c6-aedb-46c5-aa89-b2e8519feea3" />
+<img width="1634" height="608" alt="Gemini_Generated_Image_9t6k1z9t6k1z9t6k" src="https://github.com/user-attachments/assets/70c37de3-29de-4d5a-b563-381dbdd5bc24" />
+
 
 <p align="center">
   <a href="https://linkedin.com/in/aditya-prasad-1792123a2"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
