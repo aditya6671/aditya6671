@@ -10,7 +10,7 @@
 
 <img align="right" width="320" alt="Coding animation" src="https://github.com/user-attachments/assets/2f4a52de-6900-4b14-8030-b523bf2d6c6d" />
 
-❆ About Me:->
+🚀 𝙰𝚋𝚘𝚞𝚝 𝙼𝚎:->
 
 ⤷ 𝘊𝘶𝘳𝘳𝘦𝘯𝘵𝘭𝘺 𝘭𝘦𝘢𝘳𝘯𝘪𝘯𝘨 | 💻 𝘋𝘚𝘈 𝘸𝘪𝘵𝘩 𝘊++ | 𝘢𝘯𝘥 𝘴𝘵𝘳𝘦𝘯𝘨𝘵𝘩𝘦𝘯𝘪𝘯𝘨 𝘮𝘺 𝘱𝘳𝘰𝘣𝘭𝘦𝘮-𝘴𝘰𝘭𝘷𝘪𝘯𝘨 𝘴𝘬𝘪𝘭𝘭𝘴.<br>
 ⤷ Working with **Python, JavaScript and React**.<br>
