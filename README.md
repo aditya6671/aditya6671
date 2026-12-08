@@ -10,16 +10,18 @@
 
 <img align="right" width="320" alt="Coding animation" src="https://github.com/user-attachments/assets/2f4a52de-6900-4b14-8030-b523bf2d6c6d" />
 
-### 🚀 About Me
+❆ 𝑨̲𝒃̲𝒐̲𝒖̲𝒕̲ 𝑴̲𝒆̲ :->
 
-- 🌱 Learning **Data Structures & Algorithms and Full-Stack Development**
-- 👯 Open to **beginner-friendly open source and hackathon projects**
-- 💬 Ask me about **C++, Python, React and Web Development**
-- 📫 Reach me at **adityaprasad6671@gmail.com**
+⤷ 𝘊𝘶𝘳𝘳𝘦𝘯𝘵𝘭𝘺 𝘭𝘦𝘢𝘳𝘯𝘪𝘯𝘨 | 💻 𝘋𝘚𝘈 𝘸𝘪𝘵𝘩 𝘊++ | 𝘢𝘯𝘥 𝘴𝘵𝘳𝘦𝘯𝘨𝘵𝘩𝘦𝘯𝘪𝘯𝘨 𝘮𝘺 𝘱𝘳𝘰𝘣𝘭𝘦𝘮-𝘴𝘰𝘭𝘷𝘪𝘯𝘨 𝘴𝘬𝘪𝘭𝘭𝘴.
+⤷ Working with **C++, Python, JavaScript and React.
+⤷ 𝘌𝘹𝘱𝘭𝘰𝘳𝘪𝘯𝘨 🚀 𝘊++, 𝘗𝘺𝘵𝘩𝘰𝘯, 𝘋𝘢𝘵𝘢 𝘚𝘵𝘳𝘶𝘤𝘵𝘶𝘳𝘦𝘴 & 𝘈𝘭𝘨𝘰𝘳𝘪𝘵𝘩𝘮𝘴, 𝘞𝘦𝘣 𝘋𝘦𝘷𝘦𝘭𝘰𝘱𝘮𝘦𝘯𝘵, 𝘢𝘯𝘥 𝘈𝘐/𝘔𝘓.
+⤷ Open to collaborating on **open source and hackathon projects
+⤷ 𝘐 𝘦𝘯𝘫𝘰𝘺 𝘣𝘶𝘪𝘭𝘥𝘪𝘯𝘨 𝘱𝘳𝘰𝘫𝘦𝘤𝘵𝘴 🛠️ 𝘭𝘦𝘢𝘳𝘯𝘪𝘯𝘨 𝘯𝘦𝘸 𝘵𝘦𝘤𝘩𝘯𝘰𝘭𝘰𝘨𝘪𝘦𝘴, 𝘢𝘯𝘥 𝘪𝘮𝘱𝘳𝘰𝘷𝘪𝘯𝘨 𝘮𝘺 𝘤𝘰𝘥𝘪𝘯𝘨 𝘴𝘬𝘪𝘭𝘭𝘴 𝘦𝘷𝘦𝘳𝘺 𝘥𝘢𝘺.
+⤷ Reach me at **adityaprasad6671@gmail.com**
 
 <br clear="both" />
 
-### 🛠️ Languages and Tools
+### 🛠️ 𝙻𝚊𝚗𝚐𝚞𝚊𝚐𝚎𝚜 𝚊𝚗𝚍 𝚃𝚘𝚘𝚕𝚜
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,react,tailwind,nodejs,express,mysql,sklearn,git,linux,arduino&perline=8" alt="Languages and tools" />
@@ -27,7 +29,7 @@
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 </p>
 
-### 📊 GitHub Analytics
+### 📊 𝙶𝚒𝚝𝙷𝚞𝚋 𝙰𝚗𝚊𝚕𝚢𝚝𝚒𝚌𝚜
 
 <p align="center">
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faditya6671&query=%24.public_repos&label=Public%20Repositories&style=for-the-badge&color=2f81f7" alt="Public repositories" />
@@ -39,13 +41,13 @@
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aditya6671&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
-### 🔥 Contribution Streak
+### 📐 𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝚂𝚝𝚛𝚎𝚊𝚔
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=aditya6671&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
 
-### 📈 My Contribution City
+### 📈 𝙼𝚢 𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝙲𝚒𝚝𝚢
 
 <p align="center">
   <img width="90%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
