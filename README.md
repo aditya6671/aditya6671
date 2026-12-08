@@ -9,7 +9,10 @@
   <a href="mailto:adityaprasad6671@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<img width="736" height="736" alt="download (19)" src="https://github.com/user-attachments/assets/d87de785-90eb-4b03-96e4-e279b27954e7" />
+
+<img align="right" width="350" src="https://github.com/user-attachments/assets/13a401d0-68ab-4e8d-ae7d-5dbe6d43f786" alt="Coding GIF" />
+ 
+
 
 
  ♠︎ 𝐀𝐛𝐨𝐮𝐭 𝐌𝐞:->
