@@ -48,17 +48,19 @@
 ### 📈 Contribution Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aditya6671&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
+  <img width="90%" src="https://ghchart.rshah.org/2f81f7/aditya6671" alt="Contribution chart" />
 </p>
 
 ### 🕒 Commit Insights
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aditya6671&theme=tokyonight" alt="Profile details" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aditya6671&theme=tokyonight&utcOffset=5.5" alt="Commits by hour" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aditya6671&theme=tokyonight" alt="Commits by language" />
+  <img width="70%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aditya6671&theme=tokyonight" alt="Profile details" />
 </p>
 
+<p align="center">
+  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aditya6671&theme=tokyonight&utcOffset=5.5" alt="Commits by hour" />
+  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aditya6671&theme=tokyonight" alt="Commits by language" />
+</p>
 <!-- FEATURED PROJECTS: replace REPO_1 and REPO_2 with real repo names, then delete this line and the closing line below.
 ### 📌 Featured Projects
 
