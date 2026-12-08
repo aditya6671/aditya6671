@@ -1,79 +1,69 @@
-<!-- HEADER -->
 <h1 align="center">Hi 👋, I'm Aditya Prasad</h1>
-<h3 align="center">B.Tech CSE Student | Aspiring Software Developer</h3>
+<h3 align="center">Computer Science Undergraduate | Aspiring Software Developer</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aditya6671&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <a href="https://linkedin.com/in/aditya-prasad-1792123a2"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/ichigoat_18"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://instagram.com/adityaprasad_18"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:adityaprasad6671@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<img align="right" width="320" src="https://github.com/user-attachments/assets/2f4a52de-6900-4b14-8030-b523bf2d6c6d" alt="Developer Illustration" />
+<img align="right" width="320" alt="Coding animation" src="https://github.com/user-attachments/assets/2f4a52de-6900-4b14-8030-b523bf2d6c6d" />
 
-### 👨‍💻 About Me
+### 🚀 About Me
 
-- 🎓 Computer Science undergraduate
-- 🌱 Currently learning **Data Structures & Algorithms and Full-Stack Development**
-- 🤖 Exploring **Artificial Intelligence and Machine Learning**
-- 💡 Interested in building practical, real-world software solutions
-- 🤝 Open to collaborating on beginner-friendly open-source projects
+- 🌱 Learning **Data Structures & Algorithms and Full-Stack Development**
+- 👯 Open to **beginner-friendly open source and hackathon projects**
+- 💬 Ask me about **C++, Python, React and Web Development**
 - 📫 Reach me at **adityaprasad6671@gmail.com**
 
-<br clear="right"/>
+<br clear="both" />
 
----
+### 🛠️ Languages and Tools
 
-### 🌐 Connect With Me
-
-<p align="left">
-  <a href="https://linkedin.com/in/aditya-prasad-1792123a2">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.instagram.com/adityaprasad_18">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="https://leetcode.com/ichigoat_18">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
-  <a href="mailto:adityaprasad6671@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,react,tailwind,nodejs,express,mysql,sklearn,git,linux,arduino&perline=8" alt="C, C++, Python, JavaScript, TypeScript, HTML, React, Tailwind, Node.js, Express, MySQL, scikit-learn, Git, Linux, Arduino" />
+  <br />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 </p>
-
----
-
-### 💻 Languages and Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,python,js,react,html,css,tailwind,flask,fastapi,git,github,vscode,linux,mysql&perline=7" alt="Skills and Tools"/>
-</p>
-
----
 
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=aditya6671&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya6671&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faditya6671&query=%24.public_repos&label=Public%20Repositories&style=for-the-badge&color=2f81f7" alt="Public repositories" />
+  <img src="https://img.shields.io/github/stars/aditya6671?affiliations=OWNER&style=for-the-badge&label=Total%20Stars&color=e3b341" alt="Total stars" />
 </p>
 
 <p align="center">
-  <img width="65%" src="https://streak-stats.demolab.com?user=aditya6671&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=aditya6671&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aditya6671&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
----
-
-### 📈 Contribution Activity Graph
+### 🔥 Contribution Streak
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aditya6671&theme=tokyo-night&hide_border=true" alt="Contribution Activity Graph"/>
+  <img src="https://streak-stats.demolab.com?user=aditya6671&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
 
----
-
-### ⭐ GitHub Highlights
+### 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faditya6671&query=%24.public_repos&label=Public%20Repositories&color=blue&style=for-the-badge" alt="Public Repositories"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aditya6671&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
 </p>
 
+### 🕒 Commit Insights
+
 <p align="center">
-  <a
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aditya6671&theme=tokyonight" alt="Profile details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aditya6671&theme=tokyonight&utcOffset=5.5" alt="Commits by hour" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aditya6671&theme=tokyonight" alt="Commits by language" />
+</p>
+
+<!-- FEATURED PROJECTS: replace REPO_1 and REPO_2 with real repo names, then delete this line and the closing line below.
+### 📌 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/aditya6671/REPO_1"><img src="https://github-stats-extended.vercel.app/api/pin/?username=aditya6671&repo=REPO_1&theme=tokyonight" alt="REPO_1" /></a>
+  <a href="https://github.com/aditya6671/REPO_2"><img src="https://github-stats-extended.vercel.app/api/pin/?username=aditya6671&repo=REPO_2&theme=tokyonight" alt="REPO_2" /></a>
+</p>
+-->
