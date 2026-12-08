@@ -56,18 +56,4 @@
   <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aditya6671&theme=tokyonight" alt="Commits by language" />
 </p>
 
-### 🕒 Commit Insights
 
-
-<p align="center">
-  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aditya6671&theme=tokyonight&utcOffset=5.5" alt="Commits by hour" />
-  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aditya6671&theme=tokyonight" alt="Commits by language" />
-</p>
-<!-- FEATURED PROJECTS: replace REPO_1 and REPO_2 with real repo names, then delete this line and the closing line below.
-### 📌 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/aditya6671/REPO_1"><img src="https://github-stats-extended.vercel.app/api/pin/?username=aditya6671&repo=REPO_1&theme=tokyonight" alt="REPO_1" /></a>
-  <a href="https://github.com/aditya6671/REPO_2"><img src="https://github-stats-extended.vercel.app/api/pin/?username=aditya6671&repo=REPO_2&theme=tokyonight" alt="REPO_2" /></a>
-</p>
--->
