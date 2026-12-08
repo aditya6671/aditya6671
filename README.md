@@ -1,7 +1,9 @@
 <h1 align="center">Hi 👋, I'm Aditya Prasad</h1>
 <h3 align="center">Computer Science Undergraduate | Aspiring Software Developer</h3>
 
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/a5b917e7-e82d-4a26-b71d-7cff5f1e10c7" />
+
+<img align="right" width="350" src="https://github.com/user-attachments/assets/2f4a52de-6900-4b14-8030-b523bf2d6c6d" />
+
 
 
 
