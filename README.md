@@ -59,7 +59,7 @@
 ### 🕒 Commit Insights
 
 <p align="center">
-  <img width="70%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?&theme=tokyonight" alt="Profile details" />
+  <img width="70%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aditya6671&theme=tokyonight" alt="Profile details" />
 </p>
 
 <p align="center">
