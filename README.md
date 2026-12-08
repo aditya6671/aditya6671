@@ -1,7 +1,8 @@
 <h1 align="center">Hi 👋, I'm Aditya Prasad</h1>
 <h3 align="center">Computer Science Undergraduate | Aspiring Software Developer</h3>
-<img align="right" width="380" src="assets/developer-setup.webp" alt="Developer working at a computer">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aditya6671&label=Profile%20views&color=0e75b6&style=flat" alt="aditya6671" /> </p>
+<img align="right" width="380" src="assets/developer-setup.webp" alt="coding" src=<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/1c8cf809-e44d-4ee9-a6b6-7b254e4de930" />
+>
+
 
 - 🌱 I’m currently learning **Data Structures & Algorithms and Full-Stack Development**
 
