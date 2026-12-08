@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Aditya Prasad</h1>
 <h3 align="center">Computer Science Undergraduate | Aspiring Software Developer</h3>
-<img align="right"alt="coding" width="400" src="<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/309360b3-e58b-49e5-8898-2e18ecbd5eb8" />
-">
->
+<img align="right" width="380" src="<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/cebc222a-7597-4dca-922e-b236ab9097f7" />
+
+
 
 
 - 🌱 I’m currently learning **Data Structures & Algorithms and Full-Stack Development**
