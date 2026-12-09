@@ -52,18 +52,24 @@
   <img src="https://streak-stats.demolab.com?user=aditya6671&theme=radical&hide_border=true" alt="Contribution streak" />
 </p>
 
-### 📈 𝙼𝚢 𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝙲𝚒𝚝𝚢 :
+### 🏆 𝚃𝚛𝚘𝚙𝚑𝚢 𝙲𝚊𝚜𝚎 :
 
 <p align="center">
-  <img width="92%" src="https://ghchart.rshah.org/fe428e/aditya6671" alt="Contribution graph" />
+  <img src="https://github-profile-trophy.vercel.app/?username=aditya6671&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12" alt="GitHub trophies" />
+</p>
+
+### ⚡ 𝙲𝚘𝚍𝚎 𝙰𝚌𝚝𝚒𝚟𝚒𝚝𝚢 :
+
+<p align="center">
+  <img width="92%" src="https://ghchart.rshah.org/ff9a00/aditya6671" alt="Contribution graph" />
 </p>
 
 <p align="center">
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aditya6671&theme=radical" alt="Repos per language" />
+  <img src="https://streak-stats.demolab.com?user=aditya6671&theme=radical&hide_border=true&ring=f8d847&fire=ff9a00&currStreakLabel=f8d847" alt="Streak" />
+</p>
+
+<p align="center">
   <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aditya6671&theme=radical" alt="Commits per language" />
-</p>
-
-<p align="center">
   <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aditya6671&theme=radical&utcOffset=5.5" alt="Commits by hour" />
 </p>
 
