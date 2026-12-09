@@ -55,12 +55,16 @@
 ### 📈 𝙼𝚢 𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝙲𝚒𝚝𝚢 :
 
 <p align="center">
-  <img width="90%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
+  <img width="90%" src="https://ghchart.rshah.org/40c463/aditya6671" alt="Contribution graph" />
 </p>
 
 <p align="center">
-  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aditya6671&theme=tokyonight&utcOffset=5.5" alt="Commits by hour" />
-  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aditya6671&theme=tokyonight" alt="Commits by language" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aditya6671&theme=tokyonight" alt="Repos per language" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aditya6671&theme=tokyonight" alt="Commits per language" />
 </p>
 
+<p align="center">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aditya6671&theme=tokyonight&utcOffset=5.5" alt="Commits by hour" />
+</p>
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="" />
