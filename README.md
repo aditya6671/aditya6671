@@ -67,13 +67,57 @@
 
 ### 📌 𝙵𝚎𝚊𝚝𝚞𝚛𝚎𝚍 𝙿𝚛𝚘𝚓𝚎𝚌𝚝𝚜 :
 
-<p align="center">
-  <a href="https://github.com/aditya6671/CodeDoctor"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=aditya6671&repo=CodeDoctor&theme=radical&hide_border=true" alt="CodeDoctor" /></a>
-  <a href="https://github.com/aditya6671/student-score-predictor"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=aditya6671&repo=student-score-predictor&theme=radical&hide_border=true" alt="student-score-predictor" /></a>
-</p>
 
-<p align="center">
-  <a href="https://github.com/aditya6671/SpamGuard"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=aditya6671&repo=SpamGuard&theme=radical&hide_border=true" alt="SpamGuard" /></a>
-</p>
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table align="center">
+  <tr>
+    <td width="50%">
+      <h3 align="center">Code Doctor AI</h3>
+      <p align="center">
+        AI-powered code analysis, debugging and review.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=google&logoColor=white"/>
+      </p>
+      <p align="center">
+        <a href="YOUR_CODE_DOCTOR_REPO_URL">View Project →</a>
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center">AI Spam Detection</h3>
+      <p align="center">
+        Machine learning model for spam message classification.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+      </p>
+      <p align="center">
+        <a href="YOUR_SPAM_DETECTION_REPO_URL">View Project →</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <h3 align="center">Smart Ambulance Route System</h3>
+      <p align="center">
+        A smart routing system designed to help ambulances find efficient routes.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+      </p>
+      <p align="center">
+        <a href="YOUR_AMBULANCE_REPO_URL">View Project →</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,100:fe428e&height=120&section=footer" alt="" />
