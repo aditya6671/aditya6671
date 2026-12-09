@@ -67,4 +67,14 @@
   <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aditya6671&theme=tokyonight&utcOffset=5.5" alt="Commits by hour" />
 </p>
 
+### 📌 𝙵𝚎𝚊𝚝𝚞𝚛𝚎𝚍 𝙿𝚛𝚘𝚓𝚎𝚌𝚝𝚜 :
+
+<p align="center">
+  <a href="https://github.com/aditya6671/CodeDoctor"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=aditya6671&repo=CodeDoctor&theme=tokyonight&hide_border=true" alt="CodeDoctor" /></a>
+  <a href="https://github.com/aditya6671/student-score-predictor"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=aditya6671&repo=student-score-predictor&theme=tokyonight&hide_border=true" alt="student-score-predictor" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/aditya6671/SpamGuard"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=aditya6671&repo=SpamGuard&theme=tokyonight&hide_border=true" alt="SpamGuard" /></a>
+</p>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="" />
