@@ -47,12 +47,21 @@
 </p>
 
 ### 📐 𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝚂𝚝𝚛𝚎𝚊𝚔 :
+\\
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=aditya6671&theme=radical&hide_border=true" alt="Contribution streak" />
 </p>
 
 
+### 🐍 𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝚂𝚗𝚊𝚔𝚎 :
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aditya6671/aditya6671/output/snake-dark.svg" />
+    <img width="92%" alt="Contribution snake" src="https://raw.githubusercontent.com/aditya6671/aditya6671/output/snake.svg" />
+  </picture>
+</p>
 
 
 
