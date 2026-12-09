@@ -54,15 +54,6 @@
 </p>
 
 
-### 🐍 𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝚂𝚗𝚊𝚔𝚎 :
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aditya6671/aditya6671/output/snake-dark.svg" />
-    <img width="92%" alt="Contribution snake" src="https://raw.githubusercontent.com/aditya6671/aditya6671/output/snake.svg" />
-  </picture>
-</p>
-
 ### 🟡 𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝙶𝚊𝚖𝚎 :
 
 <p align="center">
