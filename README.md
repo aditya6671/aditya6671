@@ -59,11 +59,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aditya6671/aditya6671/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aditya6671/aditya6671/output/pacman-contribution-graph.svg" />
     <img width="92%" alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/aditya6671/aditya6671/output/pacman-contribution-graph.svg" />
   </picture>
 </p>
-
-
 ### 📌 𝙵𝚎𝚊𝚝𝚞𝚛𝚎𝚍 𝙿𝚛𝚘𝚓𝚎𝚌𝚝𝚜 :
 
 <p align="center">
