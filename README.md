@@ -55,7 +55,7 @@
 ### 📈 𝙼𝚢 𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝙲𝚒𝚝𝚢 :
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=aditya6671&bg_color=0d1117&color=58a6ff&line=bc8cff&point=ffffff&area=true&area_color=bc8cff&hide_border=true&custom_title=Aditya%20Prasad%27s%20Contribution%20Graph" alt="Contribution activity graph" />
+  <img width="92%" src="https://ghchart.rshah.org/bc8cff/aditya6671" alt="Contribution graph" />
 </p>
 
 <p align="center">
