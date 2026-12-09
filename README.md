@@ -27,7 +27,10 @@
 
 
 
+
+
 ### 🛠️ <u>𝙻𝚊𝚗𝚐𝚞𝚊𝚐𝚎𝚜 𝚊𝚗𝚍 𝚃𝚘𝚘𝚕𝚜</u> :
+
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,react,tailwind,nodejs,express,mysql,sklearn,git,linux,arduino&perline=8" alt="Languages and tools" />
@@ -37,6 +40,7 @@
 
 
 ### 📊 <u>𝙶𝚒𝚝𝙷𝚞𝚋 𝙰𝚗𝚊𝚕𝚢𝚝𝚒𝚌𝚜</u> :
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faditya6671&query=%24.public_repos&label=Public%20Repositories&style=for-the-badge&color=00bfa6" alt="Public repositories" />
@@ -49,6 +53,7 @@
 </p>
 
 ### 📐 <u>𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝚂𝚝𝚛𝚎𝚊𝚔</u> :
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=aditya6671&hide_border=true&background=0d1117&ring=00e5ff&fire=ffd166&currStreakNum=00e5ff&currStreakLabel=ffd166&sideNums=00bfa6&sideLabels=c9d1d9&dates=8b949e" alt="Contribution streak" />
@@ -67,7 +72,8 @@
 </p>
 
 
-📌 𝙵̲𝚎̲𝚊̲𝚝̲𝚞̲𝚛̲𝚎̲𝚍̲ 𝙿̲𝚛̲𝚘̲𝚓̲𝚎̲𝚌̲𝚝̲𝚜̲ :
+### 📌 <u>𝙵𝚎𝚊𝚝𝚞𝚛𝚎𝚍 𝙿𝚛𝚘𝚓𝚎𝚌𝚝𝚜</u> :
+
 
 <table align="center">
   <tr>
