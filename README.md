@@ -68,7 +68,6 @@
 ### 📌 𝙵𝚎𝚊𝚝𝚞𝚛𝚎𝚍 𝙿𝚛𝚘𝚓𝚎𝚌𝚝𝚜 :
 
 
-<h2 align="center">🚀 Featured Projects</h2>
 
 <table align="center">
   <tr>
