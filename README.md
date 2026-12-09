@@ -34,23 +34,23 @@
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 </p>
 
+
 ### 📊 𝙶𝚒𝚝𝙷𝚞𝚋 𝙰𝚗𝚊𝚕𝚢𝚝𝚒𝚌𝚜 :
 
 <p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faditya6671&query=%24.public_repos&label=Public%20Repositories&style=for-the-badge&color=fe428e" alt="Public repositories" />
-  <img src="https://img.shields.io/github/stars/aditya6671?affiliations=OWNER&style=for-the-badge&label=Total%20Stars&color=f8d847" alt="Total stars" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faditya6671&query=%24.public_repos&label=Public%20Repositories&style=for-the-badge&color=2f81f7" alt="Public repositories" />
+  <img src="https://img.shields.io/github/stars/aditya6671?affiliations=OWNER&style=for-the-badge&label=Total%20Stars&color=e3b341" alt="Total stars" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=aditya6671&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aditya6671&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=aditya6671&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aditya6671&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 ### 📐 𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝚂𝚝𝚛𝚎𝚊𝚔 :
-\\
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=aditya6671&theme=radical&hide_border=true" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=aditya6671&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
 
 
