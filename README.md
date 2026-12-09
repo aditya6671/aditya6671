@@ -15,7 +15,7 @@
 
 
 
- ♠︎ 𝐀𝐛𝐨𝐮𝐭 𝐌𝐞:->
+♠︎ <u>𝐀𝐛𝐨𝐮𝐭 𝐌𝐞</u> :->
 
 ⤷ 𝘊𝘶𝘳𝘳𝘦𝘯𝘵𝘭𝘺 𝘭𝘦𝘢𝘳𝘯𝘪𝘯𝘨 | 💻 𝘋𝘚𝘈 𝘸𝘪𝘵𝘩 𝘊++ | 𝘢𝘯𝘥 𝘴𝘵𝘳𝘦𝘯𝘨𝘵𝘩𝘦𝘯𝘪𝘯𝘨 𝘮𝘺 𝘱𝘳𝘰𝘣𝘭𝘦𝘮-𝘴𝘰𝘭𝘷𝘪𝘯𝘨 𝘴𝘬𝘪𝘭𝘭𝘴.<br>
 ⤷ Working with **Python, JavaScript, Fast API and React**.<br>
@@ -26,7 +26,8 @@
 ⤷ Reach me at   **adityaprasad6671@gmail.com**
 
 
-### 🛠️ 𝙻𝚊𝚗𝚐𝚞𝚊𝚐𝚎𝚜 𝚊𝚗𝚍 𝚃𝚘𝚘𝚕𝚜 :
+
+### 🛠️ <u>𝙻𝚊𝚗𝚐𝚞𝚊𝚐𝚎𝚜 𝚊𝚗𝚍 𝚃𝚘𝚘𝚕𝚜</u> :
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,react,tailwind,nodejs,express,mysql,sklearn,git,linux,arduino&perline=8" alt="Languages and tools" />
@@ -35,7 +36,7 @@
 </p>
 
 
-### 📊 𝙶𝚒𝚝𝙷𝚞𝚋 𝙰𝚗𝚊𝚕𝚢𝚝𝚒𝚌𝚜 :
+### 📊 <u>𝙶𝚒𝚝𝙷𝚞𝚋 𝙰𝚗𝚊𝚕𝚢𝚝𝚒𝚌𝚜</u> :
 
 <p align="center">
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faditya6671&query=%24.public_repos&label=Public%20Repositories&style=for-the-badge&color=00bfa6" alt="Public repositories" />
@@ -47,14 +48,14 @@
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aditya6671&layout=compact&hide_border=true&bg_color=0d1117&title_color=00e5ff&text_color=c9d1d9" alt="Top languages" />
 </p>
 
-### 📐 𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝚂𝚝𝚛𝚎𝚊𝚔 :
+### 📐 <u>𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝚂𝚝𝚛𝚎𝚊𝚔</u> :
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=aditya6671&hide_border=true&background=0d1117&ring=00e5ff&fire=ffd166&currStreakNum=00e5ff&currStreakLabel=ffd166&sideNums=00bfa6&sideLabels=c9d1d9&dates=8b949e" alt="Contribution streak" />
 </p>
 
 
-### 🟡 𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 cragph:
+### 📈 <u>𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝙶𝚛𝚊𝚙𝚑</u> :
 
 
 <p align="center">
@@ -65,9 +66,8 @@
   </picture>
 </p>
 
-### 📌 𝙵𝚎𝚊𝚝𝚞𝚛𝚎𝚍 𝙿𝚛𝚘𝚓𝚎𝚌𝚝𝚜 :
 
-
+### 📌 <u>𝙵𝚎𝚊𝚝𝚞𝚛𝚎𝚍 𝙿𝚛𝚘𝚓𝚎𝚌𝚝𝚜</u> :
 
 <table align="center">
   <tr>
@@ -82,7 +82,7 @@
         <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=google&logoColor=white"/>
       </p>
       <p align="center">
-        <a href="YOUR_CODE_DOCTOR_REPO_URL">View Project →</a>
+        <a href="https://github.com/aditya6671/CodeDoctor">View Project →</a>
       </p>
     </td>
     <td width="50%">
@@ -96,23 +96,23 @@
         <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
       </p>
       <p align="center">
-        <a href="YOUR_SPAM_DETECTION_REPO_URL">View Project →</a>
+        <a href="https://github.com/aditya6671/SpamGuard">View Project →</a>
       </p>
     </td>
   </tr>
   <tr>
     <td colspan="2">
-      <h3 align="center">Smart Ambulance Route System</h3>
+      <h3 align="center">Student Score Predictor</h3>
       <p align="center">
-        A smart routing system designed to help ambulances find efficient routes.
+        A machine learning project for predicting student academic performance.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+        <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square"/>
       </p>
       <p align="center">
-        <a href="YOUR_AMBULANCE_REPO_URL">View Project →</a>
+        <a href="https://github.com/aditya6671/student-score-predictor">View Project →</a>
       </p>
     </td>
   </tr>
