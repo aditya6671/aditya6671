@@ -37,44 +37,45 @@
 ### 📊 𝙶𝚒𝚝𝙷𝚞𝚋 𝙰𝚗𝚊𝚕𝚢𝚝𝚒𝚌𝚜 :
 
 <p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faditya6671&query=%24.public_repos&label=Public%20Repositories&style=for-the-badge&color=2f81f7" alt="Public repositories" />
-  <img src="https://img.shields.io/github/stars/aditya6671?affiliations=OWNER&style=for-the-badge&label=Total%20Stars&color=e3b341" alt="Total stars" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faditya6671&query=%24.public_repos&label=Public%20Repositories&style=for-the-badge&color=fe428e" alt="Public repositories" />
+  <img src="https://img.shields.io/github/stars/aditya6671?affiliations=OWNER&style=for-the-badge&label=Total%20Stars&color=f8d847" alt="Total stars" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=aditya6671&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aditya6671&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=aditya6671&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aditya6671&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
 </p>
 
 ### 📐 𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝚂𝚝𝚛𝚎𝚊𝚔 :
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=aditya6671&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=aditya6671&theme=radical&hide_border=true" alt="Contribution streak" />
 </p>
 
 ### 📈 𝙼𝚢 𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝙲𝚒𝚝𝚢 :
 
 <p align="center">
-  <img width="92%" src="https://ghchart.rshah.org/bc8cff/aditya6671" alt="Contribution graph" />
+  <img width="92%" src="https://ghchart.rshah.org/fe428e/aditya6671" alt="Contribution graph" />
 </p>
 
 <p align="center">
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aditya6671&theme=tokyonight" alt="Repos per language" />
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aditya6671&theme=tokyonight" alt="Commits per language" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aditya6671&theme=radical" alt="Repos per language" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aditya6671&theme=radical" alt="Commits per language" />
 </p>
 
 <p align="center">
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aditya6671&theme=tokyonight&utcOffset=5.5" alt="Commits by hour" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aditya6671&theme=radical&utcOffset=5.5" alt="Commits by hour" />
 </p>
 
 ### 📌 𝙵𝚎𝚊𝚝𝚞𝚛𝚎𝚍 𝙿𝚛𝚘𝚓𝚎𝚌𝚝𝚜 :
 
 <p align="center">
-  <a href="https://github.com/aditya6671/CodeDoctor"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=aditya6671&repo=CodeDoctor&theme=tokyonight&hide_border=true" alt="CodeDoctor" /></a>
-  <a href="https://github.com/aditya6671/student-score-predictor"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=aditya6671&repo=student-score-predictor&theme=tokyonight&hide_border=true" alt="student-score-predictor" /></a>
+  <a href="https://github.com/aditya6671/CodeDoctor"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=aditya6671&repo=CodeDoctor&theme=radical&hide_border=true" alt="CodeDoctor" /></a>
+  <a href="https://github.com/aditya6671/student-score-predictor"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=aditya6671&repo=student-score-predictor&theme=radical&hide_border=true" alt="student-score-predictor" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/aditya6671/SpamGuard"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=aditya6671&repo=SpamGuard&theme=tokyonight&hide_border=true" alt="SpamGuard" /></a>
+  <a href="https://github.com/aditya6671/SpamGuard"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=aditya6671&repo=SpamGuard&theme=radical&hide_border=true" alt="SpamGuard" /></a>
 </p>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,100:fe428e&height=120&section=footer" alt="" />
