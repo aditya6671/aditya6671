@@ -52,26 +52,9 @@
   <img src="https://streak-stats.demolab.com?user=aditya6671&theme=radical&hide_border=true" alt="Contribution streak" />
 </p>
 
-### 🏆 𝚃𝚛𝚘𝚙𝚑𝚢 𝙲𝚊𝚜𝚎 :
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=aditya6671&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12" alt="GitHub trophies" />
-</p>
 
-### ⚡ 𝙲𝚘𝚍𝚎 𝙰𝚌𝚝𝚒𝚟𝚒𝚝𝚢 :
 
-<p align="center">
-  <img width="92%" src="https://ghchart.rshah.org/ff9a00/aditya6671" alt="Contribution graph" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=aditya6671&theme=radical&hide_border=true&ring=f8d847&fire=ff9a00&currStreakLabel=f8d847" alt="Streak" />
-</p>
-
-<p align="center">
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aditya6671&theme=radical" alt="Commits per language" />
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aditya6671&theme=radical&utcOffset=5.5" alt="Commits by hour" />
-</p>
 
 ### 📌 𝙵𝚎𝚊𝚝𝚞𝚛𝚎𝚍 𝙿𝚛𝚘𝚓𝚎𝚌𝚝𝚜 :
 
