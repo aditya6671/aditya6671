@@ -63,6 +63,14 @@
   </picture>
 </p>
 
+### 🟡 𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝙶𝚊𝚖𝚎 :
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aditya6671/aditya6671/output/pacman-contribution-graph-dark.svg" />
+    <img width="92%" alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/aditya6671/aditya6671/output/pacman-contribution-graph.svg" />
+  </picture>
+</p>
 
 
 ### 📌 𝙵𝚎𝚊𝚝𝚞𝚛𝚎𝚍 𝙿𝚛𝚘𝚓𝚎𝚌𝚝𝚜 :
