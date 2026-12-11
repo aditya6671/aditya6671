@@ -10,7 +10,7 @@
 
 <img align="right" width="350" src="https://github.com/user-attachments/assets/13a401d0-68ab-4e8d-ae7d-5dbe6d43f786" alt="Coding GIF" />
 
-♠︎ <u>𝐀𝐛𝐨𝐮𝐭 𝐌𝐞</u> :->
+### ♠︎ **𝘼̲𝙗̲𝙤̲𝙪̲𝙩̲ 𝙈̲𝙚̲ :**
 
 ⤷ 𝘊𝘶𝘳𝘳𝘦𝘯𝘵𝘭𝘺 𝘭𝘦𝘢𝘳𝘯𝘪𝘯𝘨 | 💻 𝘋𝘚𝘈 𝘸𝘪𝘵𝘩 𝘊++ | 𝘢𝘯𝘥 𝘴𝘵𝘳𝘦𝘯𝘨𝘵𝘩𝘦𝘯𝘪𝘯𝘨 𝘮𝘺 𝘱𝘳𝘰𝘣𝘭𝘦𝘮-𝘴𝘰𝘭𝘷𝘪𝘯𝘨 𝘴𝘬𝘪𝘭𝘭𝘴.<br>
 ⤷ Working with **Python, JavaScript, FastAPI and React**.<br>
@@ -20,7 +20,7 @@
 
 ⤷ Reach me at **adityaprasad6671@gmail.com**
 
-### 🛠️ <u>𝙻𝚊𝚗𝚐𝚞𝚊𝚐𝚎𝚜 𝚊𝚗𝚍 𝚃𝚘𝚘𝚕𝚜</u> :
+### 🛠️ **𝙇̲𝙖̲𝙣̲𝙜̲𝙪̲𝙖̲𝙜̲𝙚̲𝙨̲ 𝙖̲𝙣̲𝙙̲ 𝙏̲𝙤̲𝙤̲𝙡̲𝙨̲ :**
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,react,tailwind,nodejs,express,mysql,sklearn,git,linux,arduino&perline=8" alt="Languages and tools" />
@@ -28,7 +28,7 @@
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 </p>
 
-### 📊 <u>𝙶𝚒𝚝𝙷𝚞𝚋 𝙰𝚗𝚊𝚕𝚢𝚝𝚒𝚌𝚜</u> :
+### 📊 **𝙂̲𝙞̲𝙩̲𝙃̲𝙪̲𝙗̲ 𝘼̲𝙣̲𝙖̲𝙡̲𝙮̲𝙩̲𝙞̲𝙘̲𝙨̲ :**
 
 <p align="center">
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faditya6671&query=%24.public_repos&label=Public%20Repositories&style=for-the-badge&color=00bfa6" alt="Public repositories" />
@@ -40,13 +40,13 @@
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aditya6671&layout=compact&hide_border=true&bg_color=0d1117&title_color=00e5ff&text_color=c9d1d9" alt="Top languages" />
 </p>
 
-### 📐 <u>𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝚂𝚝𝚛𝚎𝚊𝚔</u> :
+### 📐 **𝘾̲𝙤̲𝙣̲𝙩̲𝙧̲𝙞̲𝙗̲𝙪̲𝙩̲𝙞̲𝙤̲𝙣̲ 𝙎̲𝙩̲𝙧̲𝙚̲𝙖̲𝙠̲ :**
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=aditya6671&hide_border=true&background=0d1117&ring=00e5ff&fire=ffd166&currStreakNum=00e5ff&currStreakLabel=ffd166&sideNums=00bfa6&sideLabels=c9d1d9&dates=8b949e&timezone=Asia%2FKolkata" alt="Contribution streak" />
 </p>
 
-### 📈 <u>𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝙶𝚛𝚊𝚙𝚑</u> :
+### 📈 **𝘾̲𝙤̲𝙣̲𝙩̲𝙧̲𝙞̲𝙗̲𝙪̲𝙩̲𝙞̲𝙤̲𝙣̲ 𝙂̲𝙧̲𝙖̲𝙥̲𝙝̲ :**
 
 <p align="center">
   <picture>
@@ -56,7 +56,7 @@
   </picture>
 </p>
 
-### 📌 <u>𝙵𝚎𝚊𝚝𝚞𝚛𝚎𝚍 𝙿𝚛𝚘𝚓𝚎𝚌𝚝𝚜</u> :
+### 📌 **𝙁̲𝙚̲𝙖̲𝙩̲𝙪̲𝙧̲𝙚̲𝙙̲ 𝙋̲𝙧̲𝙤̲𝙟̲𝙚̲𝙘̲𝙩̲𝙨̲ :**
 
 <table align="center">
   <tr>
