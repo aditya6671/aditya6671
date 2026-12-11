@@ -54,11 +54,9 @@
 
 ### 📐 <u>𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝚂𝚝𝚛𝚎𝚊𝚔</u> :
 
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=aditya6671&hide_border=true&background=0d1117&ring=00e5ff&fire=ffd166&currStreakNum=00e5ff&currStreakLabel=ffd166&sideNums=00bfa6&sideLabels=c9d1d9&dates=8b949e" alt="Contribution streak" />
 </p>
-
 
 ### 📈 <u>𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝙶𝚛𝚊𝚙𝚑</u> :
 
